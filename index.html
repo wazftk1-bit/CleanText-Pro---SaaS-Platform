@@ -1,0 +1,444 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CleanText Pro - SaaS Platform</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <!-- ===== LANDING PAGE ===== -->
+    <div id="landingPage">
+        <nav class="landing-nav" id="landingNav">
+            <div class="landing-nav-inner">
+                <div class="logo"><i class="fas fa-magic"></i> CleanText Pro</div>
+                <div class="nav-links">
+                    <a href="#features">Features</a>
+                    <a href="#how-it-works">How It Works</a>
+                    <a href="#pricing">Pricing</a>
+                    <button class="nav-cta" onclick="showLogin()">Get Started</button>
+                </div>
+            </div>
+        </nav>
+
+        <section class="hero-landing">
+            <div class="hero-content">
+                <div class="hero-badge"><i class="fas fa-sparkles"></i> Trusted by 50,000+ writers</div>
+                <h1 class="hero-title">Clean Your Text <span>Instantly</span></h1>
+                <p class="hero-desc">The most powerful text cleaning and formatting tool for writers, developers, and content creators. Remove duplicates, fix encoding, normalize whitespace, and more.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="showLogin()">Start Free Trial</button>
+                    <button class="btn-secondary" onclick="showLogin()">View Demo</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="features">
+            <div class="section-title">
+                <h2>Powerful Features</h2>
+                <p>Everything you need to clean, format, and optimize your text in one place</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-broom"></i></div>
+                    <h3>Smart Cleaning</h3>
+                    <p>Automatically remove extra spaces, fix line breaks, normalize quotes, and clean invisible characters.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-language"></i></div>
+                    <h3>Encoding Fix</h3>
+                    <p>Fix broken UTF-8 characters, convert between encodings, and handle special symbols correctly.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-copy"></i></div>
+                    <h3>Duplicate Removal</h3>
+                    <p>Detect and remove duplicate lines, words, or paragraphs with intelligent fuzzy matching.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-file-export"></i></div>
+                    <h3>Multi-Format Export</h3>
+                    <p>Export cleaned text as plain text, Markdown, HTML, JSON, or CSV with one click.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+                    <h3>Batch Processing</h3>
+                    <p>Process hundreds of files at once with our powerful batch cleaning engine.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Privacy First</h3>
+                    <p>Your text never leaves your browser. All processing happens locally for maximum security.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section how-it-works" id="how-it-works">
+            <div class="section-title">
+                <h2>How It Works</h2>
+                <p>Get started in three simple steps</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Paste Your Text</h3>
+                    <p>Copy and paste your messy text into our editor. Supports plain text, HTML, Markdown, and more.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Choose Actions</h3>
+                    <p>Select which cleaning operations you want to apply. Preview changes in real-time before committing.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Export Clean Text</h3>
+                    <p>Download your perfectly cleaned text in your preferred format. Save presets for future use.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="pricing">
+            <div class="section-title">
+                <h2>Simple Pricing</h2>
+                <p>Choose the plan that fits your needs. Upgrade or downgrade anytime.</p>
+            </div>
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <h3>Free</h3>
+                    <p style="color:var(--gray);">For casual users</p>
+                    <div class="price">$0<span>/month</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Basic text cleaning</li>
+                        <li><i class="fas fa-check"></i> Up to 5,000 characters</li>
+                        <li><i class="fas fa-check"></i> 3 exports per day</li>
+                        <li><i class="fas fa-check"></i> Standard support</li>
+                    </ul>
+                    <button class="pricing-btn" onclick="showLogin()">Get Started</button>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <h3>Pro</h3>
+                    <p style="color:var(--gray);">For professionals</p>
+                    <div class="price">$9<span>/month</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> All cleaning features</li>
+                        <li><i class="fas fa-check"></i> Unlimited characters</li>
+                        <li><i class="fas fa-check"></i> Unlimited exports</li>
+                        <li><i class="fas fa-check"></i> Batch processing</li>
+                        <li><i class="fas fa-check"></i> Priority support</li>
+                    </ul>
+                    <button class="pricing-btn" onclick="showLogin()">Start Free Trial</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Team</h3>
+                    <p style="color:var(--gray);">For organizations</p>
+                    <div class="price">$29<span>/month</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Everything in Pro</li>
+                        <li><i class="fas fa-check"></i> 5 team members</li>
+                        <li><i class="fas fa-check"></i> Shared workspaces</li>
+                        <li><i class="fas fa-check"></i> API access</li>
+                        <li><i class="fas fa-check"></i> Dedicated support</li>
+                    </ul>
+                    <button class="pricing-btn" onclick="showLogin()">Contact Sales</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section testimonials">
+            <div class="section-title">
+                <h2>What Users Say</h2>
+                <p>Join thousands of satisfied customers</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="testimonial-text">"CleanText Pro saved me hours of manual editing. The encoding fix alone is worth the subscription. Absolutely essential for any content creator."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">SM</div>
+                        <div>
+                            <div class="testimonial-name">Sarah Mitchell</div>
+                            <div class="testimonial-role">Content Writer</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="testimonial-text">"As a developer, I deal with messy data daily. This tool handles everything from CSV cleaning to JSON formatting. The batch processing is a game changer."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">JK</div>
+                        <div>
+                            <div class="testimonial-name">James Kim</div>
+                            <div class="testimonial-role">Software Engineer</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="testimonial-text">"The privacy-first approach was the selling point for me. Knowing my sensitive documents never leave my browser gives me complete peace of mind."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">EP</div>
+                        <div>
+                            <div class="testimonial-name">Elena Petrova</div>
+                            <div class="testimonial-role">Legal Translator</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="landing-footer">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo"><i class="fas fa-magic"></i> CleanText Pro</div>
+                    <p>The most powerful text cleaning and formatting tool for professionals. Clean, format, and optimize your text instantly.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <a href="#">Features</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">API</a>
+                    <a href="#">Changelog</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="#">About</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Security</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>2026 CleanText Pro. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ===== LOGIN PAGE ===== -->
+    <div class="auth-page" id="loginPage">
+        <div class="auth-box">
+            <h2>Welcome Back</h2>
+            <p>Sign in to access your dashboard</p>
+            <form class="auth-form" onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="you@example.com" required value="demo@cleantext.pro">
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Enter your password" required value="password">
+                </div>
+                <button type="submit" class="auth-btn">Sign In</button>
+            </form>
+            <div class="auth-divider">or continue with</div>
+            <button class="social-btn"><i class="fab fa-google"></i> Continue with Google</button>
+            <button class="social-btn"><i class="fab fa-github"></i> Continue with GitHub</button>
+            <div class="auth-switch">Don't have an account? <a onclick="showRegister()">Sign up</a></div>
+            <div class="auth-switch" style="margin-top:0.5rem;"><a onclick="showLanding()">Back to home</a></div>
+        </div>
+    </div>
+
+    <!-- ===== REGISTER PAGE ===== -->
+    <div class="auth-page" id="registerPage">
+        <div class="auth-box">
+            <h2>Create Account</h2>
+            <p>Start your free trial today</p>
+            <form class="auth-form" onsubmit="handleRegister(event)">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Create a password" required>
+                </div>
+                <button type="submit" class="auth-btn">Create Account</button>
+            </form>
+            <div class="auth-divider">or continue with</div>
+            <button class="social-btn"><i class="fab fa-google"></i> Continue with Google</button>
+            <div class="auth-switch">Already have an account? <a onclick="showLogin()">Sign in</a></div>
+            <div class="auth-switch" style="margin-top:0.5rem;"><a onclick="showLanding()">Back to home</a></div>
+        </div>
+    </div>
+
+    <!-- ===== DASHBOARD ===== -->
+    <div class="dashboard" id="dashboard">
+        <aside class="dash-sidebar">
+            <div class="dash-logo"><i class="fas fa-magic"></i> CleanText Pro</div>
+            <nav class="dash-nav">
+                <div class="dash-nav-item active" onclick="setDashTab(this, 'overview')">
+                    <i class="fas fa-home"></i> Overview
+                </div>
+                <div class="dash-nav-item" onclick="setDashTab(this, 'cleaner')">
+                    <i class="fas fa-broom"></i> Text Cleaner
+                </div>
+                <div class="dash-nav-item" onclick="setDashTab(this, 'history')">
+                    <i class="fas fa-history"></i> History
+                </div>
+                <div class="dash-nav-item" onclick="setDashTab(this, 'settings')">
+                    <i class="fas fa-cog"></i> Settings
+                </div>
+            </nav>
+            <div class="dash-user">
+                <div class="dash-user-avatar">JD</div>
+                <div class="dash-user-info">
+                    <div class="dash-user-name">John Doe</div>
+                    <div class="dash-user-plan">Pro Plan</div>
+                </div>
+                <i class="fas fa-sign-out-alt" style="color:var(--gray);cursor:pointer;" onclick="logout()"></i>
+            </div>
+        </aside>
+
+        <main class="dash-main">
+            <div class="dash-header">
+                <h1>Dashboard</h1>
+                <div class="dash-actions">
+                    <button class="dash-action-btn" onclick="showPaymentModal()"><i class="fas fa-crown"></i> Upgrade</button>
+                    <button class="dash-action-btn primary" onclick="setDashTab(null, 'cleaner')"><i class="fas fa-plus"></i> New Project</button>
+                </div>
+            </div>
+
+            <div class="dash-stats">
+                <div class="dash-stat">
+                    <div class="dash-stat-header">
+                        <div class="dash-stat-label">Texts Cleaned</div>
+                        <div class="dash-stat-icon blue"><i class="fas fa-file-alt"></i></div>
+                    </div>
+                    <div class="dash-stat-value">1,247</div>
+                    <div class="dash-stat-change up"><i class="fas fa-arrow-up"></i> 12% this month</div>
+                </div>
+                <div class="dash-stat">
+                    <div class="dash-stat-header">
+                        <div class="dash-stat-label">Characters Saved</div>
+                        <div class="dash-stat-icon green"><i class="fas fa-compress"></i></div>
+                    </div>
+                    <div class="dash-stat-value">2.4M</div>
+                    <div class="dash-stat-change up"><i class="fas fa-arrow-up"></i> 8% this month</div>
+                </div>
+                <div class="dash-stat">
+                    <div class="dash-stat-header">
+                        <div class="dash-stat-label">Time Saved</div>
+                        <div class="dash-stat-icon orange"><i class="fas fa-clock"></i></div>
+                    </div>
+                    <div class="dash-stat-value">48h</div>
+                    <div class="dash-stat-change up"><i class="fas fa-arrow-up"></i> 15% this month</div>
+                </div>
+                <div class="dash-stat">
+                    <div class="dash-stat-header">
+                        <div class="dash-stat-label">API Calls</div>
+                        <div class="dash-stat-icon purple"><i class="fas fa-code"></i></div>
+                    </div>
+                    <div class="dash-stat-value">856</div>
+                    <div class="dash-stat-change down"><i class="fas fa-arrow-down"></i> 3% this month</div>
+                </div>
+            </div>
+
+            <div class="tool-card" id="cleanerTool">
+                <h3><i class="fas fa-broom"></i> Text Cleaner</h3>
+                <textarea class="text-area" id="textInput" placeholder="Paste your text here to clean it..."></textarea>
+                <div class="tool-actions">
+                    <button class="tool-btn" onclick="cleanText('spaces')"><i class="fas fa-align-left"></i> Remove Extra Spaces</button>
+                    <button class="tool-btn" onclick="cleanText('lines')"><i class="fas fa-paragraph"></i> Fix Line Breaks</button>
+                    <button class="tool-btn" onclick="cleanText('duplicates')"><i class="fas fa-copy"></i> Remove Duplicates</button>
+                    <button class="tool-btn" onclick="cleanText('quotes')"><i class="fas fa-quote-right"></i> Fix Quotes</button>
+                    <button class="tool-btn" onclick="cleanText('encoding')"><i class="fas fa-language"></i> Fix Encoding</button>
+                    <button class="tool-btn" onclick="cleanText('lowercase')"><i class="fas fa-font"></i> Lowercase</button>
+                    <button class="tool-btn" onclick="cleanText('uppercase')"><i class="fas fa-text-height"></i> Uppercase</button>
+                    <button class="tool-btn primary" onclick="cleanText('all')"><i class="fas fa-magic"></i> Clean All</button>
+                </div>
+                <div class="stats-bar">
+                    <div class="stat-item-d"><i class="fas fa-font"></i> <span id="charCount">0</span> characters</div>
+                    <div class="stat-item-d"><i class="fas fa-align-left"></i> <span id="wordCount">0</span> words</div>
+                    <div class="stat-item-d"><i class="fas fa-paragraph"></i> <span id="lineCount">0</span> lines</div>
+                </div>
+            </div>
+
+            <div class="dash-charts">
+                <div class="chart-card">
+                    <h3>Usage This Month</h3>
+                    <div class="chart-placeholder">
+                        <i class="fas fa-chart-bar"></i>
+                        <p>Usage analytics chart would render here</p>
+                    </div>
+                </div>
+                <div class="chart-card">
+                    <h3>Recent Activity</h3>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon blue"><i class="fas fa-broom"></i></div>
+                            <div class="activity-text">
+                                <div>Cleaned text document</div>
+                                <span>Removed 234 extra spaces</span>
+                            </div>
+                            <div class="activity-time">2m ago</div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon green"><i class="fas fa-file-export"></i></div>
+                            <div class="activity-text">
+                                <div>Exported as Markdown</div>
+                                <span>project-docs.md</span>
+                            </div>
+                            <div class="activity-time">15m ago</div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon orange"><i class="fas fa-copy"></i></div>
+                            <div class="activity-text">
+                                <div>Removed duplicates</div>
+                                <span>Found 12 duplicate lines</span>
+                            </div>
+                            <div class="activity-time">1h ago</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sub-banner">
+                <div>
+                    <h3>Upgrade to Team Plan</h3>
+                    <p>Get API access, shared workspaces, and up to 5 team members.</p>
+                </div>
+                <button onclick="showPaymentModal()">Upgrade Now</button>
+            </div>
+        </main>
+    </div>
+
+    <!-- Payment Modal -->
+    <div class="modal-overlay" id="paymentModal">
+        <div class="payment-modal">
+            <h2>Upgrade to Pro</h2>
+            <p>Enter your payment details to upgrade</p>
+            <div class="plan-selected">
+                <div>
+                    <div class="plan-name">Pro Plan</div>
+                    <div style="font-size:0.85rem;color:var(--gray);">Billed monthly</div>
+                </div>
+                <div class="plan-price">$9/mo</div>
+            </div>
+            <div class="card-input">
+                <input type="text" placeholder="Cardholder Name" class="full">
+                <input type="text" placeholder="Card Number" class="full" value="4242 4242 4242 4242">
+                <input type="text" placeholder="MM/YY" value="12/28">
+                <input type="text" placeholder="CVC" value="123">
+            </div>
+            <button class="pay-btn" onclick="processPayment()">Pay $9.00</button>
+            <div class="secure-note"><i class="fas fa-lock"></i> Secure payment powered by Stripe</div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast"><i class="fas fa-check-circle"></i><span id="toastMsg">Success!</span></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
